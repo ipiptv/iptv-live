@@ -112,8 +112,8 @@ RE_PUB_URL = re.compile(r'(dsdqpub|\.pub|/pub/)', re.I)
 URL_KEY_RE = re.compile(r'(https?://[^/]+/[^?]*)', re.I)
 HOST_RE = re.compile(r'https?://([^/:]+)', re.I)
 
-# 手工拉黑的主机（一行一个，可用 # 注释），放在 data/host-blocklist.txt
-HOST_BLOCKLIST_FILE = os.path.join(ROOT, "data", "host-blocklist.txt")
+# 主机黑名单：与发布前过滤共用同一份 assets/blacklist_hosts.txt（一行一个主机，可用 # 注释）
+HOST_BLOCKLIST_FILE = os.path.join(ROOT, "assets", "blacklist_hosts.txt")
 # 境外 4K（不属于央视/卫视，也没有对应分组）直接丢弃
 RE_FOREIGN_4K = re.compile(r'(Love Nature|Nature|Discovery|Nat Geo|National Geographic|BBC|Insight|Travel)', re.I)
 # 4K 后缀剥掉后再判断归属：CCTV4K → 央视，北京卫视4K/河北4K → 卫视
@@ -233,8 +233,8 @@ def load_host_blocklist():
     hosts = set()
     if os.path.exists(HOST_BLOCKLIST_FILE):
         for line in open(HOST_BLOCKLIST_FILE, encoding="utf-8"):
-            line = line.strip().lower()
-            if line and not line.startswith("#"):
+            line = line.split("#", 1)[0].strip().lower()
+            if line:
                 hosts.add(line)
     return hosts
 

@@ -4,8 +4,12 @@ import sys, os, glob
 from urllib.parse import urlparse
 
 def load_blacklist():
-    cands = [os.environ.get("HOST_BLACKLIST", ""), "assets/blacklist_hosts.txt",
-             os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "blacklist_hosts.txt")]
+    if os.environ.get("HOST_BLACKLIST"):
+        cands = [os.environ["HOST_BLACKLIST"]]
+    else:
+        base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
+        cands = [os.path.join(base, "blacklist_hosts.txt"),
+                 os.path.join(base, "blacklist_local.txt")]
     for p in cands:
         if p and os.path.exists(p):
             bl = set()

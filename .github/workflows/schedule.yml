@@ -171,10 +171,8 @@ jobs:
         timeout-minutes: 20
         run: python scripts/stream_check.py --budget 1800 --discover 500
 
-      # 本机央视频网关导出的官方央视/卫视线路（assets/ysp-official.m3u）。
-      # 放在排序、体检这些会剔死链的步骤之后，避免 CI 连不到 192.168.3.104 被误判成死链删掉。
-      - name: Prepend official CCTV/Satellite channels
-        run: python scripts/append_ysp_group.py
+      # 家里 8767 网关的官方线只在局域网有用（云端会被下面的 strip 全删），
+      # 所以云端不再插入；assets/ysp-official.m3u 只服务 NAS 内网版。
 
       # 云端订阅必须全部公网可达：上面那批官方台指向家里 NAS 的 8767 网关
       # （192.168.3.101），外网播放器里就是死台。发布前把私有地址段整条剔除。
@@ -188,7 +186,26 @@ jobs:
       - name: Drop 少儿 / 咪咕 groups
         run: python scripts/drop_groups.py "m3u/bbxx365*.m3u"
 
-      # 主机级黑名单：同一主机连抽 6 条全死的整段剔除，名单见 assets/blacklist_hosts.txt
+      # 主机会诊：每轮抽 40 个主机各 3 条；连续两轮全死才自动拉黑（# auto 标记），
+      # 自动拉黑满 30 天复检一次，活了自动移出；手工行只读不动。
+      - name: Host triage (auto blacklist / revive)
+        run: python scripts/host_triage.py "m3u/bbxx365_hotel.m3u"
+
+      - name: Commit host triage results (only when changed)
+        run: |
+          set -e
+          git config user.name "iptv-bot"
+          git config user.email "ipiptv@users.noreply.github.com"
+          git add assets/blacklist_hosts.txt assets/host-triage.json
+          if git diff --cached --quiet; then
+            echo "主机会诊无变化，跳过提交"
+          else
+            git commit -m "chore: 主机会诊 $(date -u '+%F %H:%M UTC')"
+            git pull --rebase -q origin main || true
+            git push origin HEAD:main || echo "推送失败（下轮再试）"
+          fi
+
+      # 主机级黑名单：名单里的主机整段剔除（手工 + 自动两来源同文件）
       - name: Drop dead hosts (host blacklist)
         run: python scripts/apply_host_blacklist.py "m3u/bbxx365*.m3u"
 
