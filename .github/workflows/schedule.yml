@@ -209,6 +209,10 @@ jobs:
       - name: Drop dead hosts (host blacklist)
         run: python scripts/apply_host_blacklist.py "m3u/bbxx365*.m3u"
 
+      # 分组内按台号排序：央视 CCTV1→CCTV17（5+ 紧跟 5，CGTN/付费台在后），卫视按转播顺序
+      - name: Order channels inside groups
+        run: python scripts/order_channels.py "m3u/bbxx365_hotel.m3u" "m3u/bbxx365_lite.m3u" "m3u/bbxx365_mini.m3u"
+
       # 国内直连 pages.dev 会因限速中断（URLSession 报"网络连接已中断"），
       # 故把产物镜像到 publish 分支，供 raw.githubusercontent / 加速代理 拉取。
       # 用 orphan + force push，分支上永远只有一个提交，不会无限膨胀。

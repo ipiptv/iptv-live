@@ -69,7 +69,7 @@ HOTEL_TARGETS = (HOTEL_CCTV_GROUP, HOTEL_SAT_GROUP)
 
 # 按台名归类（上游 bbxx365 的分组名很乱，央视/卫视常被塞进“电视剧”之类，
 # 酒店源又把央视/卫视/其他分开成组，所以统一按台名判断，不看来源分组）
-RE_4K = re.compile(r'(4K|UHD|2160|超高清)', re.I)
+RE_4K = re.compile(r'(4K|8K|UHD|2160|超高清)', re.I)
 RE_KID = re.compile(r'(儿童|少儿|卡通|动漫|CCTV[\-—]?1[4４]|卡酷|金鹰卡通|优漫|嘉佳|哈哈|炫动|小当家|亲子|宝宝|贝贝|动画)', re.I)
 RE_CCTV = re.compile(r'^(CCTV|CGTN|央视|中央)', re.I)
 # CCTV-14 单独回央视组（它本质是央视频道，只是名字里带“少儿”）
@@ -166,6 +166,9 @@ def name_group(extinf):
     return -1, None
 
 
+RE_FAKE_CCTV = re.compile(r'CCTV\s?[0-9]{3,}', re.I)
+
+
 def classify(extinf, source="bbxx"):
     """按台名 + 来源分组名归到目标分组，归不进去返回 None（直接丢弃）。
 
@@ -175,6 +178,8 @@ def classify(extinf, source="bbxx"):
     source="hotel" 时只认央视/卫视，分别进酒店专用的两组；酒店源的“其他频道”不要。
     """
     name = channel_name(extinf)
+    if RE_FAKE_CCTV.search(name):      # CCTV9576 这类聚合站拼出来的假台
+        return None
     group = get_group(extinf)
     is_4k = bool(RE_4K.search(name) or RE_GROUP_4K.search(group))
     base = RE_4K_SUFFIX.sub("", name).strip()
