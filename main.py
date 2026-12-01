@@ -353,6 +353,33 @@ def clean_channel_name(channel_name, removal_list):
 
     return channel_name
 
+# 央视标准台白名单：只放 CCTV1-17（含 5+），付费频道/外语台/购物台/电视塔一律不进央视分组
+CCTV_STD_NUM = {"1","2","3","4","5","5+","6","7","8","9","10","11","12","13","14","15","16","17"}
+CCTV_TAIL_OK = {"综合","财经","综艺","中文国际","体育","体育赛事","电影","国防军事","电视剧","纪录",
+                "科教","戏曲","社会与法","新闻","少儿","音乐","奥林匹克","农业农村",
+                "hd","高清","电信","客户端",""}
+
+def is_cctv_std(channel_name):
+    """央视标准开路频道判定：CCTV1-17 / 5+ 才进央视分组，付费频道、外语台、购物台、电视塔一律 False"""
+    name = channel_name.strip().replace(" ", "")
+    if name.startswith("CCTV"):
+        body = name[4:]
+    elif name.startswith("央视"):
+        body = name[2:]
+    else:
+        return False
+    body = body.lstrip("-—+")
+    if not body:
+        return False
+    m = re.match(r"(\d{1,2}|5\+)", body)
+    if not m:
+        return False
+    num = m.group(1)
+    if num not in CCTV_STD_NUM:
+        return False
+    tail = body[len(num):].strip("-—+_ ")
+    return tail.lower() in CCTV_TAIL_OK
+
 # 分发直播源，归类，把这部分从process_url剥离出来，为以后加入whitelist源清单做准备。
 def process_channel_line(line):
     if  "#genre#" not in line and "#EXTINF:" not in line and "," in line and "://" in line:
@@ -367,7 +394,7 @@ def process_channel_line(line):
         host_key = get_stream_host_key(cache_lookup_address)
         if channel_address not in combined_blacklist and cache_lookup_address not in active_failure_blacklist and host_key not in active_host_blacklist: # 判断当前源是否在永久黑名单、失效库或主机临时过滤中
             # 根据行内容判断存入哪个对象，开始分发
-            if "CCTV" in channel_name and check_url_existence(ys_lines, channel_address) : #央视频道
+            if is_cctv_std(channel_name) and check_url_existence(ys_lines, channel_address) : #央视频道（仅CCTV1-17标准台）
                 ys_lines.append(process_name_string(line.strip()))
             # elif channel_name in Olympics_2024_Paris_dictionary and check_url_existence(Olympics_2024_Paris_lines, channel_address): #奥运频道 ADD 2024-08-05
             #     Olympics_2024_Paris_lines.append(process_name_string(line.strip()))
