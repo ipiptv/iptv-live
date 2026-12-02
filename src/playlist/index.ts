@@ -54,7 +54,7 @@ export const m3uToPlaylist = (raw: string): IPlaylist => {
 };
 
 /** txt 转出的 m3u 使用的 EPG 地址 */
-export const TXT_EPG_URL = 'https://tv.whyun.com/epg/51zmt.xml';
+export const TXT_EPG_URL = 'https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/cc.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/e.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/difang.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/gat.xml';
 
 /**
  * 解析 `名称,地址` 格式的 txt，`分组,#genre#` 行作为后续频道的分组，

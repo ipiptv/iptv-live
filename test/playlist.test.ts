@@ -72,7 +72,7 @@ describe('txtToPlaylist', () => {
     const raw = ['央视,#genre#', 'CCTV1,rtp://239.3.1.129:8008', 'CCTV2,', '无分组'].join('\n');
     const { header, channels } = txtToPlaylist(raw);
 
-    expect(header).toBe('#EXTM3U x-tvg-url="https://tv.whyun.com/epg/51zmt.xml"');
+    expect(header).toBe('#EXTM3U x-tvg-url="https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/cc.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/e.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/difang.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/gat.xml"');
     expect(channels).toEqual([
       {
         extinf:

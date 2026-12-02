@@ -22,7 +22,7 @@ HOTEL = os.path.join(ROOT, "m3u", "hotel_tvn.m3u")
 OUT = os.path.join(ROOT, "m3u", "bbxx365_hotel.m3u")
 OTT_OUT = os.path.join(ROOT, "m3u", "bbxx365_ott.m3u")
 
-HEADER = '#EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml,https://tv.whyun.com/epg/51zmt.xml"\n'
+HEADER = '#EXTM3U x-tvg-url="https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/cc.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/e.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/difang.xml,https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data/gat.xml"\n'
 
 # ottiptv 付费订阅源：需要 UA=qqlive 才能播，缓存到 m3u/ottiptv.m3u 供下次兜底
 # 订阅地址含账号凭证，不能写进公开仓库：优先读环境变量 OTT_SUB_URL（云端用 GitHub Secret），
