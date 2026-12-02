@@ -94,3 +94,9 @@ CCTV高尔夫网球,https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV%E9%AB%
 青海卫视,https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png
 香港卫视,https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%A6%99%E6%B8%AF%E5%8D%AB%E8%A7%86.png
 黑龙江卫视,https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png
+CGTN俄语,https://gitee.com/IptvIptv/Iptv/raw/master/logos/CGTN%E4%BF%84%E8%AF%AD.png
+CCTVnews,https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctvnews.png
+广东南方卫视,https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%B9%BF%E4%B8%9C%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png
+旅游卫视,https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%97%85%E6%B8%B8%E5%8D%AB%E8%A7%86.png
+农林卫视,https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png
+CCTV4K,https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV-4K.png
