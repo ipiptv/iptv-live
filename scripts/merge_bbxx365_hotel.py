@@ -54,17 +54,17 @@ UPDATE_URL = (
 
 # 主力源最终保留的分组（其余一律不输出）
 TARGET_ORDER = [
-    "🏨酒店央视",
-    "🏨酒店卫视",
+    "❤️‍🔥酒店央视",
+    "❤️‍🔥酒店卫视",
     "❤️央视频道",
     "❤️卫视频道",
-    "💓4K频道",
+    "❤️超清频道",
     "❤️更新时间",
 ]
 
 # 酒店源单独成组（只放它的央视/卫视，其他频道（HOTEL_GROUPS 里的“其他频道”）不要）
-HOTEL_CCTV_GROUP = "🏨酒店央视"
-HOTEL_SAT_GROUP = "🏨酒店卫视"
+HOTEL_CCTV_GROUP = "❤️‍🔥酒店央视"
+HOTEL_SAT_GROUP = "❤️‍🔥酒店卫视"
 HOTEL_TARGETS = (HOTEL_CCTV_GROUP, HOTEL_SAT_GROUP)
 
 # 按台名归类（上游 bbxx365 的分组名很乱，央视/卫视常被塞进“电视剧”之类，
@@ -172,7 +172,7 @@ RE_FAKE_CCTV = re.compile(r'CCTV\s?[0-9]{3,}', re.I)
 def classify(extinf, source="bbxx"):
     """按台名 + 来源分组名归到目标分组，归不进去返回 None（直接丢弃）。
 
-    4K/8K 频道统一进「💓4K频道」独立分组（用户要求云端保留 4K）；
+    4K/8K 频道统一进「❤️超清频道」独立分组（用户要求云端保留 4K）；
     境外 4K（Love Nature 之类）仍然丢弃。
 
     source="hotel" 时只认央视/卫视，分别进酒店专用的两组；酒店源的“其他频道”不要。
@@ -200,7 +200,7 @@ def classify(extinf, source="bbxx"):
     if source != "hotel" and is_4k:
         if RE_FOREIGN_4K.search(name):
             return None
-        return "💓4K频道"
+        return "❤️超清频道"
 
     if source == "hotel":
         # 酒店源：央视 → 酒店央视，卫视 → 酒店卫视；其他频道一律不要

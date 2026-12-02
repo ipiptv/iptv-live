@@ -387,7 +387,7 @@ def main():
         clean_tests(targets)
         # 4K/8K 清理默认关闭（用户要求保留所有 4K/8K 线路），需要时加 --drop-uhd
         if getattr(args, "drop_uhd", False):
-            drop_fake_uhd([args.file], enabled=False)   # 4K 保留，交给「💓4K频道」分组
+            drop_fake_uhd([args.file], enabled=False)   # 4K 保留，交给「❤️超清频道」分组
     if args.clean_only:
         return
 
