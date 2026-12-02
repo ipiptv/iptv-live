@@ -1221,10 +1221,50 @@ def get_logo_by_channel_name(channel_name):
 # print("merged_output.m3u文件已生成。")
 
 
+# --- EPG：节目单由仓库内 epg/ 子目录每天生成，发布到 epg/xml/ ---
+EPG_RAW_BASE = "https://raw.githubusercontent.com/ipiptv/iptv-live/epg-data"
+EPG_FILES = ["cc.xml", "e.xml", "difang.xml", "gat.xml"]
+EPG_XML_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "epg", "xml")
+_epg_id_map = None
+
+
+def _norm_channel_name(name):
+    """频道名归一化：去掉 emoji、括号备注、清晰度后缀和符号，便于和节目单 id 对齐"""
+    s = (name or "").upper()
+    s = re.sub(r'[\U0001F000-\U0001FAFF\u2600-\u27BF]', '', s)
+    s = re.sub(r'[（(].*?[)）]', '', s)
+    for t in ['高清', '超清', '蓝光', '标清', '频道', 'HD', 'FHD', '4K', '8K', 'HEVC']:
+        s = s.replace(t, '')
+    return re.sub(r'[^0-9A-Z\u4e00-\u9fff+.]', '', s)
+
+
+def load_epg_id_map():
+    """读取 epg/xml 下的节目单，建立 '归一化频道名 -> 节目单 channel id' 映射"""
+    global _epg_id_map
+    if _epg_id_map is not None:
+        return _epg_id_map
+    _epg_id_map = {}
+    if not os.path.isdir(EPG_XML_DIR):
+        return _epg_id_map
+    for fn in sorted(os.listdir(EPG_XML_DIR)):
+        if not fn.endswith('.xml'):
+            continue
+        try:
+            s = open(os.path.join(EPG_XML_DIR, fn), encoding='utf-8', errors='ignore').read()
+        except Exception:
+            continue
+        for cid, body in re.findall(r'<channel id="([^"]+)"(.*?)</channel>', s, re.S):
+            _epg_id_map.setdefault(_norm_channel_name(cid), cid)
+            for dn in re.findall(r'<display-name[^>]*>([^<]*)</display-name>', body):
+                _epg_id_map.setdefault(_norm_channel_name(dn), cid)
+    return _epg_id_map
+
+
 def make_m3u(txt_file, m3u_file):
     try:
-        #output_text = '#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml,https://epg.112114.xyz/pp.xml.gz,https://assets.livednow.com/epg.xml"\n'
-        output_text = '#EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"\n'
+        output_text = '#EXTM3U x-tvg-url="%s"\n' % ",".join(
+            "%s/%s" % (EPG_RAW_BASE, f) for f in EPG_FILES)
+        id_map = load_epg_id_map()
 
         # # 打开txt文件读取
         # with open(txt_file, 'r', encoding='utf-8') as txt:
@@ -1253,11 +1293,13 @@ def make_m3u(txt_file, m3u_file):
                 channel_name = parts[0]
                 channel_url = parts[1]
                 logo_url=get_logo_by_channel_name(channel_name)
+                tvg_id = id_map.get(_norm_channel_name(channel_name))
+                id_attr = f' tvg-id="{tvg_id}"' if tvg_id else ''
                 if logo_url is None:  #not found logo
-                    output_text += f"#EXTINF:-1 group-title=\"{group_name}\",{channel_name}\n"
+                    output_text += f"#EXTINF:-1{id_attr} group-title=\"{group_name}\",{channel_name}\n"
                     output_text += f"{channel_url}\n"
                 else:
-                    output_text += f"#EXTINF:-1  tvg-name=\"{channel_name}\" tvg-logo=\"{logo_url}\"  group-title=\"{group_name}\",{channel_name}\n"
+                    output_text += f"#EXTINF:-1{id_attr}  tvg-name=\"{channel_name}\" tvg-logo=\"{logo_url}\"  group-title=\"{group_name}\",{channel_name}\n"
                     output_text += f"{channel_url}\n"
 
         with open(f"{m3u_file}", "w", encoding='utf-8') as file:

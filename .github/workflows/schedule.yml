@@ -37,6 +37,20 @@ jobs:
           persist-credentials: true
           fetch-depth: 0
 
+      # 节目单由同仓库 epg-data 分支每天 05:00 生成（见 epg.yml），
+      # 这里把它拉到 epg/xml/，main.py 生成 m3u 时据此补 tvg-id
+      - name: 拉取节目单
+        run: |
+          mkdir -p epg/xml
+          if git fetch --depth=1 origin epg-data 2>/dev/null; then
+            for f in cc e difang gat; do
+              git show origin/epg-data:$f.xml > epg/xml/$f.xml
+            done
+            ls -lh epg/xml
+          else
+            echo "暂无 epg-data 分支，本轮不补 tvg-id"
+          fi
+
       # 失效缓存 / 主机信誉库：不进仓库（data/ 被忽略），用 cache 当"滚动状态"，
       # 每次跑完自动存一份新的，下次优先取最近的一份。7 天没跑缓存被清时从空开始。
       - name: Restore stream-check state
