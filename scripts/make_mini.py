@@ -26,12 +26,12 @@ CANDIDATES = 6    # 每频道最多探测的候选数
 
 GROUPS = {
     "❤️央视频道", "❤️卫视频道", "❤️专享央视", "❤️专享卫视",
-    "❤️超清频道", "💕国际台",
+    "❤️4K频道", "💕国际台",
 }
 
 # 分组在文件里的出场顺序（集合本身无序，必须显式写死）：央视打头
 GROUP_ORDER = ["❤️央视频道", "❤️专享央视", "❤️卫视频道", "❤️专享卫视",
-               "❤️超清频道", "💕国际台"]
+               "❤️4K频道", "💕国际台"]
 
 FAIL_CACHE = "data/stream-check/failure-cache.json"
 HARD_REASONS = {"not_found", "connection_error", "no_signal"}

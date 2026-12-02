@@ -84,6 +84,14 @@ if [ -f "$WORK/admin.html" ]; then
   echo "admin.html: 已复制到 Gitee 根目录"
 fi
 
+# 台标图：assets/logos/ 整目录推到 Gitee 的 logos/，
+# m3u 里的 tvg-logo 就写 https://gitee.com/IptvIptv/Iptv/raw/master/logos/<名字>.png
+if [ -d "$WORK/assets/logos" ]; then
+  rm -rf /tmp/gitee/logos && mkdir -p /tmp/gitee/logos
+  find "$WORK/assets/logos" -maxdepth 1 -name '*.png' -exec cp {} /tmp/gitee/logos/ \;
+  echo "台标图: 已复制 $(ls /tmp/gitee/logos | wc -l | tr -d ' ') 张到 Gitee logos/"
+fi
+
 cd /tmp/gitee
 git add -A
 if git diff --cached --quiet; then
