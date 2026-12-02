@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T04:09:53Z",
-  "updated_at_cst": "2026-12-02 12:09",
+  "updated_at": "2026-12-02T04:27:32Z",
+  "updated_at_cst": "2026-12-02 12:27",
   "sources": [
     {
       "file": "bbxx365_hotel.m3u",
@@ -8,7 +8,7 @@
       "note": "常规分组 + 🌹酒店源，已按规则归并去重；付费源已单独一份",
       "gitee": "https://gitee.com/IptvIptv/Iptv/raw/master/bbxx365_hotel.m3u",
       "github": "https://raw.githubusercontent.com/ipiptv/iptv-sources/publish/bbxx365_hotel.m3u",
-      "count": 3367,
+      "count": 3363,
       "groups": 6
     },
     {
