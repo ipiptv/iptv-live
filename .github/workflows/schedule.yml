@@ -167,13 +167,23 @@ jobs:
             echo "上游源列表与缓存均无变化，跳过提交"
           else
             git commit -m "chore: 同步上游源列表与缓存 $(date -u '+%Y-%m-%d %H:%M UTC')"
-            # 期间可能有别的提交落到 main（例如临时触发的回滚），先 rebase 再推，避免 non-fast-forward
-            if ! git push origin HEAD:main; then
+            # 期间可能有别的提交落到 main（手动推送、别的任务），先 rebase 再推，避免 non-fast-forward。
+            # 注意：本步骤之外还有上线步骤改过的未跟踪/未暂存文件（m3u/ 等），
+            # 直接 rebase 会报 "unstaged changes"，所以必须开 autoStash；并且重试几次。
+            ok=0
+            for i in 1 2 3 4; do
+              if git push origin HEAD:main; then ok=1; break; fi
+              echo "推送被拒（第 ${i} 次），拉远端后 rebase 重试"
               git fetch -q origin main
-              git rebase -X ours origin/main || git rebase --abort || true
-              git push origin HEAD:main
+              git -c rebase.autoStash=true rebase -X ours origin/main || { git rebase --abort || true; }
+              sleep 5
+            done
+            if [ "$ok" != "1" ]; then
+              echo "推送始终被拒：远程 main 持续有新提交，本轮放弃提交上游同步（不影响后续发布）"
+              git reset --soft HEAD~1
+            else
+              echo "已提交并推送上游更新"
             fi
-            echo "已提交并推送上游更新"
           fi
 
       - name: Merge bbxx365 + hotel_tvn (whitelist)
