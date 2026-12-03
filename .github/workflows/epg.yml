@@ -1,9 +1,9 @@
 name: EPG 节目单生成
 
-# 每天 21:00 UTC = 北京时间 05:00，比三班抓源早半小时，先备好节目单
+# 节目单已并入 update schedule（每轮抓源先检查 epg-data 是否过期、过期就地生成），
+# 这里不再挂定时触发：GitHub 对公开仓的 cron 会丢单，实测一次都没触发过。
+# 保留本工作流仅作手动补跑入口（workflow_dispatch）。
 on:
-  schedule:
-    - cron: '0 21 * * *'
   workflow_dispatch:
 
 permissions:
