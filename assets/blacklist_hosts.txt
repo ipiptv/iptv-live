@@ -123,3 +123,4 @@ www.youtube.com  # 手工：垫播/公共流主机
 112.234.21.153  # auto 2026-12-02 0/3
 b.xiongnas.top  # auto 2026-12-02 0/3
 a.xiongnas.top  # auto 2026-12-02 0/3
+116.117.105.71  # auto 2026-12-04 0/3
