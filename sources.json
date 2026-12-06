@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T08:47:19Z",
-  "updated_at_cst": "2026-12-06 16:47",
+  "updated_at": "2026-12-06T14:00:06Z",
+  "updated_at_cst": "2026-12-06 22:00",
   "sources": [
     {
       "file": "bbxx365_hotel.m3u",
@@ -17,7 +17,7 @@
       "note": "全部源，不筛不并；已删同名同地址的完全重复，同频道多条备用源保留",
       "gitee": "https://gitee.com/IptvIptv/Iptv/raw/master/bbxx365.m3u",
       "github": "https://raw.githubusercontent.com/ipiptv/iptv-sources/publish/bbxx365.m3u",
-      "count": 16258,
+      "count": 16345,
       "groups": 70
     },
     {
@@ -26,7 +26,7 @@
       "note": "挑过的常规源，比全集干净，比合并版杂",
       "gitee": "https://gitee.com/IptvIptv/Iptv/raw/master/bbxx365_lite.m3u",
       "github": "https://raw.githubusercontent.com/ipiptv/iptv-sources/publish/bbxx365_lite.m3u",
-      "count": 7251,
+      "count": 7260,
       "groups": 25
     },
     {
@@ -35,7 +35,7 @@
       "note": "只留央视/卫视/专享/4K/国际台，每台 2 条源，弱网和播放器超时短时用",
       "gitee": "https://gitee.com/IptvIptv/Iptv/raw/master/bbxx365_mini.m3u",
       "github": "https://raw.githubusercontent.com/ipiptv/iptv-sources/publish/bbxx365_mini.m3u",
-      "count": 367,
+      "count": 368,
       "groups": 3
     },
     {
