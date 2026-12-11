@@ -165,3 +165,4 @@ stream.qhbtv.com  # auto 2026-12-09 0/3
 60.214.104.110  # auto 2026-12-10 0/3
 b.zgjok.com  # auto 2026-12-10 0/3
 183.66.15.146  # auto 2026-12-10 0/3
+www.wjyu.top  # auto 2026-12-11 0/3
