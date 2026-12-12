@@ -442,7 +442,7 @@ http://82.157.146.229:8900/play/608807420
 #EXTINF:-1 tvg-id="CCTV1"  tvg-name="CCTV1" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV1.png"  group-title="❤️央视频道",CCTV1
 http://183.223.157.33:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV1"  tvg-name="CCTV1" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV1.png"  group-title="❤️央视频道",CCTV1
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/600/index.m3u8?msisdn=20261212220048c8c973dc1c834399acb288c9eb546bad&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261212220048&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=218.28.233.106&SecurityKey=20261212220048&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b1bbab9b780158448a2021c41443b2a0
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/600/index.m3u8?msisdn=202612130152215f1f2abc479d4fe49cbd981fb8958f4a&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261213015221&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=218.28.233.106&SecurityKey=20261213015221&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=93dcb6b0a35179297cec565906713ba4
 #EXTINF:-1 tvg-id="CCTV1"  tvg-name="CCTV1" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV1.png"  group-title="❤️央视频道",CCTV1
 http://120.76.248.139/live/bfgd/4200000201.m3u8
 #EXTINF:-1 tvg-id="CCTV1"  tvg-name="CCTV1" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV1.png"  group-title="❤️央视频道",CCTV1
@@ -634,7 +634,7 @@ http://82.157.146.229:8900/play/631780532
 #EXTINF:-1 tvg-id="CCTV2"  tvg-name="CCTV2" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV2.png"  group-title="❤️央视频道",CCTV2
 http://go.kdsvip.top/ysp/cctv2
 #EXTINF:-1 tvg-id="CCTV2"  tvg-name="CCTV2" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV2.png"  group-title="❤️央视频道",CCTV2
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/600/index.m3u8?msisdn=202612122000527c89fed60cbb47ee9a625ae6d0e7cda9&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261212200052&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=218.28.233.106&SecurityKey=20261212200052&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=19525a9315ee8fda41bea07784d5b25a
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/600/index.m3u8?msisdn=20261213040052a63943ef5a7e41499fb5bfe0c9605c8a&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261213040052&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=218.28.233.106&SecurityKey=20261213040052&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7d9340f90b6ca6ff153ebd74743974fb
 #EXTINF:-1 tvg-id="CCTV2"  tvg-name="CCTV2" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV2.png"  group-title="❤️央视频道",CCTV2
 http://202.168.187.208:9089/tsfile/live/0002_1.m3u8
 #EXTINF:-1 tvg-id="CCTV2"  tvg-name="CCTV2" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV2.png"  group-title="❤️央视频道",CCTV2
@@ -802,7 +802,7 @@ https://ysp.lml1971.ccwu.cc/cctv3/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV3"  tvg-name="CCTV3" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV3.png"  group-title="❤️央视频道",CCTV3
 http://82.157.146.229:8900/play/624878271
 #EXTINF:-1 tvg-id="CCTV3"  tvg-name="CCTV3" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV3.png"  group-title="❤️央视频道",CCTV3
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/1000/index.m3u8?msisdn=2026121219450874b8bb7b4bd64267a45ca7dac9d3d98e&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261212194508&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=218.28.233.106&SecurityKey=20261212194508&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=23bee19d06cccee233b893eff3ab43c8
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/1000/index.m3u8?msisdn=202612130200559aecd74a587649babaf56f9510b10f3b&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261213020055&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=218.28.233.106&SecurityKey=20261213020055&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c1303809134f8616044abbc5f427a927
 #EXTINF:-1 tvg-id="CCTV3"  tvg-name="CCTV3" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV3.png"  group-title="❤️央视频道",CCTV3
 http://183.215.134.239:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV3"  tvg-name="CCTV3" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV3.png"  group-title="❤️央视频道",CCTV3
@@ -857,8 +857,6 @@ http://ysift55.xyz/live/52TLK6U/TNLMRY9/957712.ts
 http://ysift55.xyz/52TLK6U/TNLMRY9/269826
 #EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
 http://69.30.245.50/live/cctv4.m3u8
-#EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
-http://primestreams.tv:826/live/TammyMccready/eGj6lFxVyG/119452.ts
 #EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
 http://192.151.150.154/live/cctv4k.m3u8
 #EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
@@ -1024,7 +1022,7 @@ http://82.157.146.229:8900/play/608807416
 #EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
 http://82.157.146.229:8900/play/608807419
 #EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/600/index.m3u8?msisdn=20261212201801ef52729545ec40ad903fd02835732471&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261212201801&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=218.28.233.106&SecurityKey=20261212201801&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=f4f76258131996b4325fb9e4b44e95e6
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/600/index.m3u8?msisdn=20261213034206fb002b63bf93451b916abd3c2ff4c680&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261213034206&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=218.28.233.106&SecurityKey=20261213034206&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=fdbff11fbebaa8584d06e29a7838a859
 #EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
 http://114.252.236.205:8000/rtp/239.3.1.105:8092
 #EXTINF:-1 tvg-id="CCTV4"  tvg-name="CCTV4" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV4.png"  group-title="❤️央视频道",CCTV4
@@ -1204,7 +1202,7 @@ http://219.147.245.238:25480/newlive/live/hls/5/live.m3u8
 #EXTINF:-1 tvg-id="CCTV5"  tvg-name="CCTV5" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV5.png"  group-title="❤️央视频道",CCTV5
 https://ysp.lml1971.ccwu.cc/cctv5/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV5"  tvg-name="CCTV5" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV5.png"  group-title="❤️央视频道",CCTV5
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/600/index.m3u8?msisdn=202612122054102dadf001ac30443b9a0a3e4083e97448&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261212205410&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=218.28.233.106&SecurityKey=20261212205410&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b6c1aff113980d3a6b147e6bc0059e72
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/600/index.m3u8?msisdn=20261213040137fe755d89d3b145729d84137b2b4386f1&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261213040137&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=218.28.233.106&SecurityKey=20261213040137&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5160a2e918bb90094e904e88886143eb
 #EXTINF:-1 tvg-id="CCTV5"  tvg-name="CCTV5" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV5.png"  group-title="❤️央视频道",CCTV5
 http://60.29.124.66:6080/hls/16/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5"  tvg-name="CCTV5" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV5.png"  group-title="❤️央视频道",CCTV5
@@ -1290,6 +1288,8 @@ http://0000505.xyz:8888/rtp/239.76.254.215:9000
 #EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
 http://sdray.gicp.net:8822/rtp/239.16.20.5:10050
 #EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
+http://www.yyf1991.top:9999/rtp/233.18.204.67:5140
+#EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
 http://server.juzhijian.com:8822/rtp/239.16.20.5:10050
 #EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
 http://www.rongrong.me:14022/rtp/233.18.204.67:5140
@@ -1358,7 +1358,7 @@ http://113.26.251.182:8009/hls/18/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/600/index.m3u8?msisdn=20261211220246f947b4692b024a86b126aa599e85dfdd&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261211220246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=218.28.233.106&SecurityKey=20261211220246&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8256f117873e184d3c8ccd4f64076497
 #EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/600/index.m3u8?msisdn=20261212220245bb1fff2ee96649738ee74f605515c444&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261212220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=218.28.233.106&SecurityKey=20261212220245&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e0a458de6536bed6e638f4b42086c094
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/600/index.m3u8?msisdn=202612130202469dcbeebf1ed04e06aba569bbc0afe801&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261213020246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=218.28.233.106&SecurityKey=20261213020246&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e1451b7ff9ef325ecce7f550a225f987
 #EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
 http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV5+"  tvg-name="CCTV5+" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv5%2B.png"  group-title="❤️央视频道",CCTV5+
@@ -1390,6 +1390,8 @@ http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://59.39.89.130:60901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
+http://173.208.212.130:8181/1080p/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://173.208.212.130:8181/720p/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://112.46.105.20:8009/hls/6/index.m3u8
@@ -1401,6 +1403,8 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
 http://74.91.26.218:82/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://198.204.240.250:82/live/cctv6.m3u8
+#EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
+http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://107.150.60.122/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
@@ -1502,6 +1506,8 @@ http://113.26.251.182:8009/hls/6/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://61.138.99.166:1080/hls/6/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
+http://124.228.160.3:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://121.57.88.206:898/hls/6/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
@@ -1514,7 +1520,7 @@ http://82.157.146.229:8900/play/624878396
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://101.66.194.151:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/1000/index.m3u8?msisdn=20261212220245f29e602486d84b2985e65f07392b32ff&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261212220245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=218.28.233.106&SecurityKey=20261212220245&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e4f3d01cc6c37ee1a0370211bf411a7c
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/1000/index.m3u8?msisdn=202612130111210a9304b13d6d4df8b800f316b6a72c01&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261213011121&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=218.28.233.106&SecurityKey=20261213011121&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b3dd059e3395608bdb0e3c23114171c0
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
 http://xxwx.yoesun.com/xxw/1905电影网.php?id=cctv6
 #EXTINF:-1 tvg-id="CCTV6"  tvg-name="CCTV6" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV6.png"  group-title="❤️央视频道",CCTV6
@@ -1684,7 +1690,7 @@ http://101.66.195.54:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV7"  tvg-name="CCTV7" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV7.png"  group-title="❤️央视频道",CCTV7
 http://101.66.199.46:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV7"  tvg-name="CCTV7" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV7.png"  group-title="❤️央视频道",CCTV7
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/50/index.m3u8?msisdn=202612122001094222466e77d644a0b3f5afb29c6f9a09&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261212200109&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=218.28.233.106&SecurityKey=20261212200109&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2c7c3ebdc28d22f33c128a6c097fbd54
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/50/index.m3u8?msisdn=20261213040109a42a41e5fe1b4cf89160209e3b322409&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261213040109&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=218.28.233.106&SecurityKey=20261213040109&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a0fb752e81fb28616b66947580c675eb
 #EXTINF:-1 tvg-id="CCTV7"  tvg-name="CCTV7" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV7.png"  group-title="❤️央视频道",CCTV7
 http://60.29.124.66:6080/hls/18/index.m3u8
 #EXTINF:-1 tvg-id="CCTV7"  tvg-name="CCTV7" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV7.png"  group-title="❤️央视频道",CCTV7
@@ -1732,9 +1738,13 @@ http://107.150.60.122/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
 http://192.151.150.154/live/cctv8k.m3u8
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
+http://204.12.221.218:8181/3m1080p/cctv8.m3u8
+#EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
 http://222.169.85.8:9901/tsfile/live/0008_1.m3u8
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
 http://58.56.162.102:4466/newlive/live/hls/9/live.m3u8
+#EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
+http://198.204.228.26/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
 http://vpn.famcloud.top:9878/rtp/239.3.1.175:8001
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
@@ -1850,7 +1860,7 @@ http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
 http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?msisdn=202612112202466c71ca72789c44fc95ed3da99c3e30bb&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261211220246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=218.28.233.106&SecurityKey=20261211220246&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bae9b3db388e263c63454d1288388db1
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?msisdn=20261212220246b793cc2259484acfb85e0eb96640695d&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261212220246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=218.28.233.106&SecurityKey=20261212220246&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a09f456d575192c546f08ca2633645b6
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/1000/index.m3u8?msisdn=202612130202467378a54477be4065ab435509491a1036&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261213020246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=218.28.233.106&SecurityKey=20261213020246&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3613f6b76ece969a2a1f1ca6b12f96fe
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
 http://183.215.134.239:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV8"  tvg-name="CCTV8" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV8.png"  group-title="❤️央视频道",CCTV8
@@ -2014,13 +2024,11 @@ http://175.8.28.207:9999/tsfile/live/0009_1.m3u8
 #EXTINF:-1 tvg-id="CCTV9"  tvg-name="CCTV9" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV9.png"  group-title="❤️央视频道",CCTV9
 http://101.66.198.48:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV9"  tvg-name="CCTV9" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV9.png"  group-title="❤️央视频道",CCTV9
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/50/index.m3u8?msisdn=2026121221141521d1d3d1a5db4182b33c1add66872453&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261212211415&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=218.28.233.106&SecurityKey=20261212211415&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8efd967be0838362d9e75972e569bf2b
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/50/index.m3u8?msisdn=20261213040116744fdabaf4ff40ed802f2c7a5e6e3b6b&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261213040116&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=218.28.233.106&SecurityKey=20261213040116&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a0694936436d7ebe79a5decd14404243
 #EXTINF:-1 tvg-id="CCTV9"  tvg-name="CCTV9" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV9.png"  group-title="❤️央视频道",CCTV9
 http://114.252.236.205:8000/rtp/239.3.1.62:8112
 #EXTINF:-1 tvg-id="CCTV9"  tvg-name="CCTV9" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV9.png"  group-title="❤️央视频道",CCTV9
 http://58.17.48.228:808/hls/9/index.m3u8
-#EXTINF:-1 tvg-id="CCTV9"  tvg-name="CCTV9" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV9.png"  group-title="❤️央视频道",CCTV9
-http://125.89.163.44:8888/udp/239.77.1.160:5146
 #EXTINF:-1 tvg-id="CCTV9"  tvg-name="CCTV9" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV9.png"  group-title="❤️央视频道",CCTV9
 http://58.254.14.61:808/hls/9/index.m3u8
 #EXTINF:-1 tvg-id="CCTV9"  tvg-name="CCTV9" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV9.png"  group-title="❤️央视频道",CCTV9
@@ -2190,7 +2198,7 @@ http://82.157.146.229:8900/play/624878405
 #EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
 http://218.13.139.26:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/1000/index.m3u8?msisdn=202612122001194a64241e766e4fb9973084b87645ee92&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261212200119&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=218.28.233.106&SecurityKey=20261212200119&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9287f4b18d6fc0b478a34e653d6bbc86
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/1000/index.m3u8?msisdn=202612130401193b4f6cf3304046a19d7acc30fb490965&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261213040119&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=218.28.233.106&SecurityKey=20261213040119&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c28158c57172456ddace0badc1a471c5
 #EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
 http://60.29.124.66:6080/hls/21/index.m3u8
 #EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
@@ -2213,8 +2221,6 @@ http://183.223.157.33:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=
 http://61.136.172.236:9901/tsfile/live/0010_1.m3u8
 #EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
 rtsp://180.95.143.19/PLTV/88888910/224/3221225577/10000100000000060000000000107357_0.smil
-#EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
-http://125.89.163.44:8888/udp/239.77.1.113:5146
 #EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
 http://39.164.160.249:9901/tsfile/live/0010_1.m3u8
 #EXTINF:-1 tvg-id="CCTV10"  tvg-name="CCTV10" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV10.png"  group-title="❤️央视频道",CCTV10
@@ -2356,15 +2362,13 @@ http://101.66.198.48:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
 http://175.8.28.207:9999/tsfile/live/0011_1.m3u8
 #EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/50/20200103/index.m3u8?msisdn=202612122113085563e417b6cc46e98d371e1046775c72&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261212211308&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=218.28.233.106&SecurityKey=20261212211308&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=7f38cbd287518d586e8726769046b954
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/50/20200103/index.m3u8?msisdn=20261213011546930e87f641724083af709a9f98bfe25c&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261213011546&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=218.28.233.106&SecurityKey=20261213011546&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c1338f27a9c4d98521e80c58dac7b05c
 #EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
 http://114.252.236.205:8000/rtp/239.3.1.152:8120
 #EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
 http://60.29.124.66:6080/hls/22/index.m3u8
 #EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
 http://39.164.160.249:9901/tsfile/live/0011_1.m3u8
-#EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
-http://125.89.163.44:8888/udp/239.77.1.238:5146
 #EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
 http://60.2.190.206:4000/udp/239.253.93.153:6321
 #EXTINF:-1 tvg-id="CCTV11"  tvg-name="CCTV11" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV11.png"  group-title="❤️央视频道",CCTV11
@@ -2532,7 +2536,7 @@ http://101.66.199.201:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=
 #EXTINF:-1 tvg-id="CCTV12"  tvg-name="CCTV12" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV12.png"  group-title="❤️央视频道",CCTV12
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=2026121122024686986beedfde4d038ff9ede72c33759d&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261211220246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261211220246&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6bab14ab37e14ded500781af7a130804
 #EXTINF:-1 tvg-id="CCTV12"  tvg-name="CCTV12" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV12.png"  group-title="❤️央视频道",CCTV12
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=20261212220246a93ca699d9b5422fb55f41c252da7bc5&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261212220246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261212220246&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8e379219966a0d53d909a7a533661d4f
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/50/index.m3u8?msisdn=2026121302024661540ee8249948fcb511fde6a857c39e&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261213020246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=218.28.233.106&SecurityKey=20261213020246&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e8992acd1e0e430e9a7f30c45548fc5f
 #EXTINF:-1 tvg-id="CCTV12"  tvg-name="CCTV12" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV12.png"  group-title="❤️央视频道",CCTV12
 http://dms.yryyj.site:8188/udp/239.76.246.162:1234
 #EXTINF:-1 tvg-id="CCTV12"  tvg-name="CCTV12" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV12.png"  group-title="❤️央视频道",CCTV12
@@ -2694,9 +2698,7 @@ https://ysp.lml1971.ccwu.cc/cctv13/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV13"  tvg-name="CCTV13" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV13.png"  group-title="❤️央视频道",CCTV13
 http://82.157.146.229:8900/play/608807423
 #EXTINF:-1 tvg-id="CCTV13"  tvg-name="CCTV13" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV13.png"  group-title="❤️央视频道",CCTV13
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/1000/index.m3u8?msisdn=20261212203900b1d64864f99f44c4a2ecdbcd6e7715ae&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261212203900&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=218.28.233.106&SecurityKey=20261212203900&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=87d4aa95f033f45bc5876e9cf8ea8ef2
-#EXTINF:-1 tvg-id="CCTV13"  tvg-name="CCTV13" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV13.png"  group-title="❤️央视频道",CCTV13
-http://125.89.163.44:8888/udp/239.77.0.188:5146
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/1000/index.m3u8?msisdn=20261213035831aaa11989332d457da9179d9893545908&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261213035831&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=218.28.233.106&SecurityKey=20261213035831&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=ed3e4af3ac6802b4bd1408419c6ee507
 #EXTINF:-1 tvg-id="CCTV13"  tvg-name="CCTV13" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV13.png"  group-title="❤️央视频道",CCTV13
 http://60.29.124.66:6080/hls/23/index.m3u8
 #EXTINF:-1 tvg-id="CCTV13"  tvg-name="CCTV13" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV13.png"  group-title="❤️央视频道",CCTV13
@@ -2733,6 +2735,8 @@ http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
 http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
+http://204.12.221.218:8181/3m1080p/cctv14.m3u8
 #EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
 http://107.150.60.122/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
@@ -2858,9 +2862,7 @@ http://82.157.146.229:8900/play/624878440
 #EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
 http://101.66.194.75:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/1000/index.m3u8?msisdn=20261212213829061b35a6746c4309965468d1ee5f45e9&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261212213829&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=218.28.233.106&SecurityKey=20261212213829&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=dc4bb9313f610c8c85a29943a69711c8
-#EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
-http://125.89.163.44:8888/udp/239.77.1.161:5146
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/1000/index.m3u8?msisdn=202612130401260981266021b64a1bb85948ba4694839f&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261213040126&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=218.28.233.106&SecurityKey=20261213040126&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=af4a34021a771364e9ea417787c015dd
 #EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
 http://60.2.190.206:4000/udp/239.253.92.198:6063
 #EXTINF:-1 tvg-id="CCTV14"  tvg-name="CCTV14" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV14.png"  group-title="❤️央视频道",CCTV14
@@ -2901,6 +2903,8 @@ http://153.0.171.163:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 http://74.91.26.218:82/live/cctv15hd.m3u8
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://107.150.60.122/live/cctv15hd.m3u8
+#EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
+http://204.12.221.218:8181/3m1080p/cctv15.m3u8
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://222.169.85.8:9901/tsfile/live/0015_1.m3u8
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
@@ -2960,8 +2964,6 @@ http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://61.178.227.57:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
-http://104.152.209.49:8181/720p/cctv15.m3u8
-#EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://139.214.181.174:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://219.147.245.238:25480/newlive/live/hls/16/live.m3u8
@@ -3018,11 +3020,9 @@ http://82.157.146.229:8900/play/673168223
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://101.66.194.151:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/50/index.m3u8?msisdn=20261212220246a4dd9445990c40f09bab8d69976b530c&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261212220246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=218.28.233.106&SecurityKey=20261212220246&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=035fbdfbb08bc3f618f3c854bfb4e45d
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/50/index.m3u8?msisdn=2026121302024609563d0608e2468c8ed9a8f1149da507&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261213020246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=218.28.233.106&SecurityKey=20261213020246&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=aa17123d30b2d714e6d2f49738f7eba5
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://114.252.236.205:8000/rtp/239.3.1.153:8136
-#EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
-http://125.89.163.44:8888/udp/239.77.1.239:5146
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
 http://dms.yryyj.site:8188/udp/239.76.245.252:1234
 #EXTINF:-1 tvg-id="CCTV15"  tvg-name="CCTV15" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV15.png"  group-title="❤️央视频道",CCTV15
@@ -3145,8 +3145,6 @@ http://219.147.245.238:25480/newlive/live/hls/107/live.m3u8
 https://ysp.lml1971.ccwu.cc/cctv16/playlist.m3u8
 #EXTINF:-1 tvg-id="CCTV16"  tvg-name="CCTV16" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV16.png"  group-title="❤️央视频道",CCTV16
 https://hls-gateway.vpstv.net/streams/709089.m3u8
-#EXTINF:-1 tvg-id="CCTV16"  tvg-name="CCTV16" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV16.png"  group-title="❤️央视频道",CCTV16
-http://125.89.163.44:8888/udp/239.77.0.165:5146
 #EXTINF:-1 tvg-id="CCTV16"  tvg-name="CCTV16" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV16.png"  group-title="❤️央视频道",CCTV16
 http://dms.yryyj.site:8188/udp/239.76.246.98:1234
 #EXTINF:-1 tvg-id="CCTV16"  tvg-name="CCTV16" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/CCTV16.png"  group-title="❤️央视频道",CCTV16
@@ -3278,7 +3276,7 @@ http://go.kdsvip.top/ysp/cctv17
 #EXTINF:-1 tvg-id="CCTV17"  tvg-name="CCTV17" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv17.png"  group-title="❤️央视频道",CCTV17
 http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m3u8?msisdn=20261211220247b3eab66c60864fbcb83170a52f952dcf&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261211220247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=218.28.233.106&SecurityKey=20261211220247&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bfb00ddfa21137f77ed96c9bdef9d274
 #EXTINF:-1 tvg-id="CCTV17"  tvg-name="CCTV17" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv17.png"  group-title="❤️央视频道",CCTV17
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m3u8?msisdn=20261212220246328aa978f8874b93a9a73f98ca12b257&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261212220246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=218.28.233.106&SecurityKey=20261212220246&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9f645f9f11b97bebde81ec9176111678
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/50/index.m3u8?msisdn=202612130202460f8730f67d884db7bc6ce5bd258185be&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261213020246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=218.28.233.106&SecurityKey=20261213020246&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b649acca9b9708e8fdb639458824efd0
 #EXTINF:-1 tvg-id="CCTV17"  tvg-name="CCTV17" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv17.png"  group-title="❤️央视频道",CCTV17
 http://60.2.190.206:4000/udp/239.253.93.150:6318
 #EXTINF:-1 tvg-id="CCTV17"  tvg-name="CCTV17" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/cctv17.png"  group-title="❤️央视频道",CCTV17
@@ -3498,8 +3496,6 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 #EXTINF:-1 tvg-id="湖南卫视"  tvg-name="湖南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖南卫视
 http://183.215.134.239:19901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖南卫视"  tvg-name="湖南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖南卫视
-http://125.89.163.44:8888/udp/239.77.1.5:5146
-#EXTINF:-1 tvg-id="湖南卫视"  tvg-name="湖南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖南卫视
 http://113.56.95.69:53765/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖南卫视"  tvg-name="湖南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖南卫视
 http://58.17.48.228:808/hls/31/index.m3u8
@@ -3665,8 +3661,6 @@ http://111.61.236.247:9081/hls/25/index.m3u8
 http://101.66.198.193:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="浙江卫视"  tvg-name="浙江卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",浙江卫视
 http://101.66.198.255:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="浙江卫视"  tvg-name="浙江卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",浙江卫视
-http://125.89.163.44:8888/udp/239.77.1.33:5146
 #EXTINF:-1 tvg-id="江苏卫视"  tvg-name="江苏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江苏卫视
 http://218.13.170.98:9901/tsfile/live/1003_1.m3u8
 #EXTINF:-1 tvg-id="江苏卫视"  tvg-name="江苏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江苏卫视
@@ -3784,7 +3778,7 @@ https://ysp.lml1971.ccwu.cc/js_jsws/playlist.m3u8
 #EXTINF:-1 tvg-id="江苏卫视"  tvg-name="江苏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江苏卫视
 http://74.91.26.218:82/live/jswshd.m3u8
 #EXTINF:-1 tvg-id="江苏卫视"  tvg-name="江苏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江苏卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/600/index.m3u8?msisdn=20261212211304c95a063e01b54330a6a90037be1f683f&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261212211304&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=218.28.233.106&SecurityKey=20261212211304&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=fc79e8f14c78df13189f943fa686a158
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/600/index.m3u8?msisdn=202612130116143abe983f8eea41f09fc84d1355d287a8&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261213011614&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=218.28.233.106&SecurityKey=20261213011614&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2e4695c1d17a67d3e58804aa68e024df
 #EXTINF:-1 tvg-id="江苏卫视"  tvg-name="江苏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江苏卫视
 http://60.2.190.206:4000/rtp/239.253.92.88:8018
 #EXTINF:-1 tvg-id="江苏卫视"  tvg-name="江苏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江苏卫视
@@ -3936,11 +3930,9 @@ http://74.91.26.218:82/live/dfwshd.m3u8
 #EXTINF:-1 tvg-id="东方卫视"  tvg-name="东方卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东方卫视
 http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/600/index.m3u8?msisdn=202612112202493cb81b1709cb42fe9d7c96578ef42e2f&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261211220249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=218.28.233.106&SecurityKey=20261211220249&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=3d95c08657e18358755447a08f9d86c6
 #EXTINF:-1 tvg-id="东方卫视"  tvg-name="东方卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东方卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/600/index.m3u8?msisdn=202612122202493784c2bdbe1744e39299ddb8d04e72cf&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261212220249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=218.28.233.106&SecurityKey=20261212220249&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5ef214ee412a3846d44fc2887ed427c2
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/600/index.m3u8?msisdn=202612130202490e38726272974a51bf57813eaa4573c3&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261213020249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=218.28.233.106&SecurityKey=20261213020249&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=658eebae2ffd6eb2f2088f25231335b3
 #EXTINF:-1 tvg-id="东方卫视"  tvg-name="东方卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东方卫视
 http://183.215.134.239:19901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="东方卫视"  tvg-name="东方卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东方卫视
-http://125.89.163.44:8888/udp/239.77.1.218:5146
 #EXTINF:-1 tvg-id="东方卫视"  tvg-name="东方卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东方卫视
 http://39.164.160.249:9901/tsfile/live/0107_1.m3u8
 #EXTINF:-1 tvg-id="东方卫视"  tvg-name="东方卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东方卫视
@@ -4088,7 +4080,7 @@ http://82.157.146.229:8900/play/630287636
 #EXTINF:-1 tvg-id="北京卫视"  tvg-name="北京卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",北京卫视
 http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="北京卫视"  tvg-name="北京卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",北京卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/bjws/50/20251127/index.m3u8?msisdn=2026121221013995d1eaa5c045415db2101fbc03247e59&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261212210139&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=218.28.233.106&SecurityKey=20261212210139&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2c8e444fcf843d11ec5c105e6de3f585
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/bjws/50/20251127/index.m3u8?msisdn=20261213034049c888c74318244bebb93a85be797a22bd&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261213034049&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=218.28.233.106&SecurityKey=20261213034049&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=61687af12b433742b31e21b82d1083bc
 #EXTINF:-1 tvg-id="北京卫视"  tvg-name="北京卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",北京卫视
 http://39.164.160.249:9901/tsfile/live/0122_1.m3u8
 #EXTINF:-1 tvg-id="北京卫视"  tvg-name="北京卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",北京卫视
@@ -4179,8 +4171,6 @@ http://113.195.172.192:1808/hls/186/index.m3u8
 http://219.147.245.238:25480/newlive/live/hls/88/live.m3u8
 #EXTINF:-1 tvg-id="安徽卫视"  tvg-name="安徽卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",安徽卫视
 http://go.kdsvip.top/ysp/ahws
-#EXTINF:-1 tvg-id="安徽卫视"  tvg-name="安徽卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",安徽卫视
-http://125.89.163.44:8888/udp/239.77.1.92:5146
 #EXTINF:-1 tvg-id="安徽卫视"  tvg-name="安徽卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",安徽卫视
 http://61.163.181.78:9901/tsfile/live/1038_1.m3u8?key=txiptv&url=tvzb.com
 #EXTINF:-1 tvg-id="安徽卫视"  tvg-name="安徽卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",安徽卫视
@@ -4413,6 +4403,8 @@ http://219.147.245.238:25480/newlive/live/hls/98/live.m3u8
 http://45.192.97.170:8880/play/1779.m3u8
 #EXTINF:-1 tvg-id="广东卫视"  tvg-name="广东卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",广东卫视
 http://tv.8610000.cn:555/gdtv/gdtv.php?id=43
+#EXTINF:-1 tvg-id="广东卫视"  tvg-name="广东卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",广东卫视
+http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=202612130342100a7a3df9f1bb4a8a94ef959eac2905d0&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261213034210&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=218.28.233.106&SecurityKey=20261213034210&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=83282aaa0b9108374f78b5e626f58285
 #EXTINF:-1 tvg-id="广东卫视"  tvg-name="广东卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",广东卫视
 http://183.215.134.239:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东卫视"  tvg-name="广东卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",广东卫视
@@ -4668,10 +4660,6 @@ http://110.72.84.47:808/hls/33/index.m3u8
 #EXTINF:-1 tvg-id="重庆卫视"  tvg-name="重庆卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",重庆卫视
 http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=20261211220251f4a73a82e0da48ddb45366b36ad7d0e1&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261211220251&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=218.28.233.106&SecurityKey=20261211220251&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=d306cbd6c96e99d864193e6d78f3493c
 #EXTINF:-1 tvg-id="重庆卫视"  tvg-name="重庆卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",重庆卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/chongqing/1000/index.m3u8?msisdn=20261212220250d589d65d1c894a5482a3edb6e6eb802e&mdspid=&spid=600697&netType=0&sid=5910022305&pid=2028597139&timestamp=20261212220250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910914&ParentNodeID=-99&assertID=5910022305&client_ip=218.28.233.106&SecurityKey=20261212220250&promotionId=&mvid=5900004329&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=2996829a45802b78f2f4ab3deff41b67
-#EXTINF:-1 tvg-id="重庆卫视"  tvg-name="重庆卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",重庆卫视
-http://125.89.163.44:8888/udp/239.77.1.162:5146
-#EXTINF:-1 tvg-id="重庆卫视"  tvg-name="重庆卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",重庆卫视
 http://58.57.40.22:9901/tsfile/live/0142_1.m3u8
 #EXTINF:-1 tvg-id="重庆卫视"  tvg-name="重庆卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",重庆卫视
 http://183.131.246.250:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -4904,9 +4892,7 @@ http://82.157.146.229:8900/play/947472496
 #EXTINF:-1 tvg-id="湖北卫视"  tvg-name="湖北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖北卫视
 http://101.66.194.75:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="湖北卫视"  tvg-name="湖北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖北卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/1000/index.m3u8?msisdn=20261212211436475c5a5cba7d4edcaa90f8b5c2f27fec&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261212211436&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=218.28.233.106&SecurityKey=20261212211436&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=95f2df75bb79b7ac2094c39039f76651
-#EXTINF:-1 tvg-id="湖北卫视"  tvg-name="湖北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖北卫视
-http://125.89.163.44:8888/udp/239.77.1.93:5146
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/1000/index.m3u8?msisdn=202612130402462ec84980919346e29daf823df96fb0df&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261213040246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=218.28.233.106&SecurityKey=20261213040246&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=9c69a38cde954240a3308a1beb6dbe73
 #EXTINF:-1 tvg-id="湖北卫视"  tvg-name="湖北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖北卫视
 http://113.56.95.69:53765/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="湖北卫视"  tvg-name="湖北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",湖北卫视
@@ -5024,15 +5010,13 @@ http://45.192.97.170:8880/play/1868.m3u8
 #EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
 http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=e9f572947578e6ab00065221b2842222&wsTime=1797019401
 #EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
-http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=62f14d9d423fb130d2a849354f5009c4&wsTime=1797102197
+http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=1d3c9b863523c883639de4936df9b774&wsTime=1797120275
 #EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd-henanwssd-600/index.m3u8?msisdn=20261212220249b838cf0f5baf4489bd4dc9efe73df41d&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261212220249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=218.28.233.106&SecurityKey=20261212220249&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=07c0570f304e12adf555775efccd25ed
+http://hlsztemgsplive.miguvideo.com:8080/wd-henanwssd-600/index.m3u8?msisdn=202612130202495f82db57c71d4321a4af4dd30765f27e&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261213020249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=218.28.233.106&SecurityKey=20261213020249&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=abf9316c4b227956236620631061293c
 #EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
 http://tvpull.dxhmt.cn:9081/tv/11425-1.m3u8
 #EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
 http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=88295ad4c23801b4db8f2e9c29bc4789&wsTime=1770595078
-#EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
-http://125.89.163.44:8888/udp/239.77.1.229:5146
 #EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
 http://39.164.160.249:9901/tsfile/live/0139_1.m3u8
 #EXTINF:-1 tvg-id="河南卫视"  tvg-name="河南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河南卫视
@@ -5154,7 +5138,7 @@ http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=2510710360&k=3d44740039027301
 #EXTINF:-1 tvg-id="河北卫视"  tvg-name="河北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河北卫视
 http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="河北卫视"  tvg-name="河北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河北卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hbws/50/20251225/index.m3u8?msisdn=20261212192523a67cc72e800b4f309227e5ac4a10f0ee&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261212192523&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=218.28.233.106&SecurityKey=20261212192523&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=041ead74c2d47f652c0d20fe34131fa8
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/hbws/50/20251225/index.m3u8?msisdn=2026121302010627671c3d6b51449b9e5a7ab0eb6bd1e3&mdspid=&spid=600725&netType=0&sid=5910022316&pid=2028597139&timestamp=20261213020106&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962042070&ParentNodeID=-99&assertID=5910022316&client_ip=218.28.233.106&SecurityKey=20261213020106&promotionId=&mvid=5900006782&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=297a3ef9d51215eb7f8da01fbfa27368
 #EXTINF:-1 tvg-id="河北卫视"  tvg-name="河北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河北卫视
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-id="河北卫视"  tvg-name="河北卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",河北卫视
@@ -5294,9 +5278,7 @@ http://219.147.245.238:25480/newlive/live/hls/87/live.m3u8
 #EXTINF:-1 tvg-id="东南卫视"  tvg-name="东南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东南卫视
 http://101.66.194.151:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="东南卫视"  tvg-name="东南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东南卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/dongnanws/50/20230724/index.m3u8?msisdn=20261212220138e77407e026334705b44fdc5e7ad2ba2d&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261212220138&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=218.28.233.106&SecurityKey=20261212220138&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1d1b398f6c86f23b17f23ca8253a1b27
-#EXTINF:-1 tvg-id="东南卫视"  tvg-name="东南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东南卫视
-http://125.89.163.44:8888/udp/239.77.1.104:5146
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/dongnanws/50/20230724/index.m3u8?msisdn=20261213020130bb17d65e4cf343d295dbcc42466e3cfb&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261213020130&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=218.28.233.106&SecurityKey=20261213020130&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=72456e8318a0a36415b3fec89f75697b
 #EXTINF:-1 tvg-id="东南卫视"  tvg-name="东南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东南卫视
 http://101.66.198.255:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="东南卫视"  tvg-name="东南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",东南卫视
@@ -5438,11 +5420,9 @@ http://82.157.146.229:8900/play/783847495
 #EXTINF:-1 tvg-id="江西卫视"  tvg-name="江西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江西卫视
 http://101.66.194.75:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="江西卫视"  tvg-name="江西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江西卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/50/20190820/index.m3u8?msisdn=202612122202492d829a416a584530bc37a08de7c5ecfe&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261212220249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=218.28.233.106&SecurityKey=20261212220249&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1b4639f09506c055cf5ebf35ed19d73e
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/50/20190820/index.m3u8?msisdn=20261213020249b6edc217ec214833a69d33a925047ae1&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261213020249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=218.28.233.106&SecurityKey=20261213020249&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6012ff7b1c0408831b6ca11d88f2d2ce
 #EXTINF:-1 tvg-id="江西卫视"  tvg-name="江西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江西卫视
 http://183.215.134.239:19901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="江西卫视"  tvg-name="江西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江西卫视
-http://125.89.163.44:8888/udp/239.77.1.219:5146
 #EXTINF:-1 tvg-id="江西卫视"  tvg-name="江西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江西卫视
 http://113.56.95.69:53765/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江西卫视"  tvg-name="江西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",江西卫视
@@ -5540,7 +5520,7 @@ http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid
 #EXTINF:-1 tvg-id="辽宁卫视"  tvg-name="辽宁卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",辽宁卫视
 http://go.kdsvip.top/ysp/lnws
 #EXTINF:-1 tvg-id="辽宁卫视"  tvg-name="辽宁卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",辽宁卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/1000/index.m3u8?msisdn=202612122202493ca37c68644b4de09bbe51996517ff72&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261212220249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=218.28.233.106&SecurityKey=20261212220249&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6ee5d382db6c6b800e299b78524b60e6
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/1000/index.m3u8?msisdn=20261213020249905f0ef1db054a0a8ed9b6ddf3a6c148&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261213020249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=218.28.233.106&SecurityKey=20261213020249&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b3d6873e2bdc457653aa8f31ab1ecab4
 #EXTINF:-1 tvg-id="辽宁卫视"  tvg-name="辽宁卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",辽宁卫视
 http://101.66.198.255:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="辽宁卫视"  tvg-name="辽宁卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",辽宁卫视
@@ -5628,7 +5608,7 @@ http://219.147.245.238:25480/newlive/live/hls/106/live.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视"  tvg-name="黑龙江卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",黑龙江卫视
 http://go.kdsvip.top/ysp/hljws
 #EXTINF:-1 tvg-id="黑龙江卫视"  tvg-name="黑龙江卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",黑龙江卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/50/20251225/index.m3u8?msisdn=20261212200247cd65c66b30b242c399cfb747e33e0582&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261212200247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=218.28.233.106&SecurityKey=20261212200247&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=482a41463c218b6aac06b5e06d73fef6
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/50/20251225/index.m3u8?msisdn=202612130402475822ac7ddac64424905cbd2edf8f01cc&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261213040247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=218.28.233.106&SecurityKey=20261213040247&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=0a4ba35bb52c466c153a9a78ce05592f
 #EXTINF:-1 tvg-id="黑龙江卫视"  tvg-name="黑龙江卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",黑龙江卫视
 http://61.136.172.236:9901/tsfile/live/0143_1.m3u8
 #EXTINF:-1 tvg-id="黑龙江卫视"  tvg-name="黑龙江卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",黑龙江卫视
@@ -5712,7 +5692,7 @@ http://45.192.97.170:8880/play/1859.m3u8
 #EXTINF:-1 tvg-id="吉林卫视"  tvg-name="吉林卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",吉林卫视
 http://go.kdsvip.top/ysp/jlws
 #EXTINF:-1 tvg-id="吉林卫视"  tvg-name="吉林卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",吉林卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=20261212220250812609830cac400e9296947e9d1b300e&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261212220250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=218.28.233.106&SecurityKey=20261212220250&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=78869aefeeee9f92beb34f0e328c8501
+http://hlsztemgsplive.miguvideo.com:8080/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=202612130202505c588e4fb49249668cc4acb72cb9d71c&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261213020250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=218.28.233.106&SecurityKey=20261213020250&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=89917bbb55d3cdac5004033a29e8c91f
 #EXTINF:-1 tvg-id="吉林卫视"  tvg-name="吉林卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",吉林卫视
 http://101.66.198.255:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="吉林卫视"  tvg-name="吉林卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",吉林卫视
@@ -5802,7 +5782,7 @@ http://82.157.146.229:8900/play/738910838
 #EXTINF:-1 tvg-id="陕西卫视"  tvg-name="陕西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",陕西卫视
 http://101.66.198.48:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="陕西卫视"  tvg-name="陕西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",陕西卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/shan3xiws/50/20220809/index.m3u8?msisdn=2026121220393609e2ddf8b497438d949ca6938672ec99&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261212203936&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=218.28.233.106&SecurityKey=20261212203936&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=63037173be460e0ed7a86ca594b5d5b0
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/shan3xiws/50/20220809/index.m3u8?msisdn=20261213035843c9d9c1080b394cf483cfd95a36263b5d&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261213035843&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=218.28.233.106&SecurityKey=20261213035843&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=1e88c764b28eb7e744e6b619068b8f7d
 #EXTINF:-1 tvg-id="陕西卫视"  tvg-name="陕西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",陕西卫视
 http://hlsbkmgsplive.miguvideo.com/migu/kailu/shan3xiws/57/20220809/index.m3u8?msisdn=&mtv_session=&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=
 #EXTINF:-1 tvg-id="陕西卫视"  tvg-name="陕西卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",陕西卫视
@@ -5917,8 +5897,6 @@ http://198.204.228.26/live/ynwshd.m3u8
 http://204.12.221.218:8181/3m1080p/ynws.m3u8
 #EXTINF:-1 tvg-id="云南卫视"  tvg-name="云南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",云南卫视
 http://182.150.23.74:808/hls/29/index.m3u8
-#EXTINF:-1 tvg-id="云南卫视"  tvg-name="云南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",云南卫视
-http://60.187.247.96:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="云南卫视"  tvg-name="云南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",云南卫视
 http://222.169.85.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="云南卫视"  tvg-name="云南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",云南卫视
@@ -6310,7 +6288,7 @@ http://110.72.84.47:808/hls/50/index.m3u8
 #EXTINF:-1 tvg-id="宁夏卫视"  tvg-name="宁夏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",宁夏卫视
 http://112.99.193.34:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="宁夏卫视"  tvg-name="宁夏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",宁夏卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=20261212200246bec6b661be3b409aaeab9b3a6c5a7ca8&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261212200246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=218.28.233.106&SecurityKey=20261212200246&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=bb90ef7dabcd42049f4b1966f98277b2
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/2018/SD/ningxia/1000/index.m3u8?msisdn=20261213040247675317b10c514258be25785940684e37&mdspid=&spid=600697&netType=0&sid=5910022262&pid=2028597139&timestamp=20261213040247&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=738910535&ParentNodeID=-99&assertID=5910022262&client_ip=218.28.233.106&SecurityKey=20261213040247&promotionId=&mvid=5900004337&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=b9155d593f9bd16cf87301ddef5dfe26
 #EXTINF:-1 tvg-id="宁夏卫视"  tvg-name="宁夏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",宁夏卫视
 http://cssbyd.imwork.net:8082/hls/45/index.m3u8
 #EXTINF:-1 tvg-id="宁夏卫视"  tvg-name="宁夏卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",宁夏卫视
@@ -6364,7 +6342,7 @@ http://45.192.97.170:8880/play/1879.m3u8
 #EXTINF:-1 tvg-id="青海卫视"  tvg-name="青海卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",青海卫视
 http://139.213.240.6:4203/rtp/239.0.2.42:5670
 #EXTINF:-1 tvg-id="青海卫视"  tvg-name="青海卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",青海卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=2026121222025043a1ffb2effc4035abf01bf6c467eb56&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261212220250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=218.28.233.106&SecurityKey=20261212220250&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=6dc1c0d984cbfd3f89d29bd4d27a0de2
+http://hlsztemgsplive.miguvideo.com:8080/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=20261213020250c9b9dbfaf7164d8fbc010e3df6e8f3c7&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261213020250&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=218.28.233.106&SecurityKey=20261213020250&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=95ee1c0e1edb4e15ae01f0e12b82a1b3
 #EXTINF:-1 tvg-id="青海卫视"  tvg-name="青海卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",青海卫视
 http://110.53.218.182:9902/tsfile/live/0140_1.m3u8
 #EXTINF:-1 tvg-id="青海卫视"  tvg-name="青海卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",青海卫视
@@ -6608,7 +6586,7 @@ http://110.72.84.64:808/hls/1/index.m3u8
 #EXTINF:-1 tvg-id="海南卫视"  tvg-name="海南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",海南卫视
 http://go.kdsvip.top/ysp/hainws
 #EXTINF:-1 tvg-id="海南卫视"  tvg-name="海南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",海南卫视
-http://hlsztemgsplive.miguvideo.com:8080/envivo_x/SD/lvyou/711/index.m3u8?msisdn=20261212205442d0cc174a1fb74658b5a7aaad8b0343b0&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261212205442&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=218.28.233.106&SecurityKey=20261212205442&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4921edae9e2de206a3cc264d8b47247f
+http://hlsztemgsplive.miguvideo.com:8080/envivo_x/SD/lvyou/711/index.m3u8?msisdn=20261213040102c175f4fa2450451fbf570e356a81bb0f&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261213040102&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=218.28.233.106&SecurityKey=20261213040102&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=ZQ-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=c700ab6145059f19325d64aef31b90b3
 #EXTINF:-1 tvg-id="海南卫视"  tvg-name="海南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",海南卫视
 http://107.150.60.122/live/hainwshd.m3u8
 #EXTINF:-1 tvg-id="海南卫视"  tvg-name="海南卫视" tvg-logo="https://gitee.com/IptvIptv/Iptv/raw/master/logos/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png"  group-title="❤️卫视频道",海南卫视
@@ -6877,5 +6855,5 @@ http://tylive.kan0512.com/norecord/csztv4k_fhd.flv
 http://tylive.kan0512.com/norecord/csztv4k_hd.flv
 #EXTINF:-1 tvg-logo="https://live.fanmingming.cn/tv/%E8%8B%8F%E5%B7%9E4K.png"  group-title="❤️4K频道",苏州4k
 http://tylive.kan0512.com/norecord/csztv4k_hd.m3u8
-#EXTINF:-1 group-title="💗更新时间",20261212 23:35:22
+#EXTINF:-1 group-title="💗更新时间",20261213 04:12:16
 https://txmov2.a.kwimgs.com/upic/2024/01/09/12/BMjAyNDAxMDkxMjA2MDdfMzQ4MzI0MjA1OF8xMjE2Nzg4Mjk4NTZfMF8z_b_Bc9f7d3b0c4b69136e61d8328a8538bd2.mp4?clientCacheKey=3xajh8b4u5j6uva_b.mp4
