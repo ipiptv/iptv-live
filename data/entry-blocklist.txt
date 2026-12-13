@@ -1,0 +1,10 @@
+# 单条流永久拉黑清单（merge_bbxx365_hotel.py 读取）
+# 规则：每行一个 URL 子串，小写，命中即丢弃该条；同主机其它频道不受影响
+# 用途：某个台排序靠前的那条其实是测试台 / 点播回看台 / 垫播流，而非真直播
+# 整机拉黑请用 data/host-blocklist.txt
+
+# CCTV-14 少儿：第一个频道是测试台（auth=test 的测试令牌，画面为测试页），非真直播
+38.75.136.137:98/gslb/dsdqbv/cctv14hd
+
+# 浙江卫视：第一个频道是点播频道（cztv 点播流），非直播信号
+ali-xwl.cztv.com/live/channel011080plxw

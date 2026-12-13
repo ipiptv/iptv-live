@@ -27,6 +27,10 @@ HEADER = '#EXTM3U x-tvg-url="https://raw.githubusercontent.com/ipiptv/iptv-live/
 # ottiptv 付费订阅源：需要 UA=qqlive 才能播，缓存到 m3u/ottiptv.m3u 供下次兜底
 # 订阅地址含账号凭证，不能写进公开仓库：优先读环境变量 OTT_SUB_URL（云端用 GitHub Secret），
 # 本地可放在 data/ott_sub_url.txt（已 gitignore）
+# 单条流永久拉黑（按 URL 子串匹配，命中即丢弃该条，不影响同主机其它频道）
+# 用于“某个台的第一条其实是测试台/点播回看台”这类情况
+ENTRY_BLOCKLIST_FILE = os.path.join(ROOT, "data", "entry-blocklist.txt")
+
 OTT_URL_FILE = os.path.join(ROOT, "data", "ott_sub_url.txt")
 OTT_CACHE = os.path.join(ROOT, "m3u", "ottiptv.m3u")
 OTT_UA = "qqlive"
@@ -232,6 +236,26 @@ def classify(extinf, source="bbxx"):
     if RE_GROUP_UPDATE.search(group):
         return "💗更新时间"
     return None
+
+
+def load_entry_blocklist():
+    """单条流拉黑清单：每行一个 URL 子串，# 后为注释。
+
+    与整机拉黑（host-blocklist）不同，这里只丢命中的那一行，
+    同主机下的其它频道照常保留。
+    """
+    pats = []
+    if os.path.exists(ENTRY_BLOCKLIST_FILE):
+        for line in open(ENTRY_BLOCKLIST_FILE, encoding="utf-8"):
+            line = line.split("#", 1)[0].strip().lower()
+            if line:
+                pats.append(line)
+    return pats
+
+
+def entry_blocked(url, pats):
+    u = (url or "").lower()
+    return any(p in u for p in pats)
 
 
 def load_host_blocklist():
@@ -466,6 +490,17 @@ def main():
         raw += [(channel_name(l), hotel_lines[i + 1]) for i, l in enumerate(hotel_lines) if l.startswith("#EXTINF")]
     else:
         print("警告：未找到 %s，本次只输出 bbxx365 部分" % HOTEL)
+    entry_pats = load_entry_blocklist()
+    if entry_pats and raw:
+        before = len(raw)
+        dropped = [n for n, u in raw if entry_blocked(u, entry_pats)]
+        raw = [(n, u) for n, u in raw if not entry_blocked(u, entry_pats)]
+        if dropped:
+            print("单条拉黑命中 %d 条（%s）: %s" % (
+                before - len(raw),
+                ", ".join(sorted(set(dropped))[:8]),
+                ENTRY_BLOCKLIST_FILE))
+
     shared = shared_paths(raw)
     block = load_host_blocklist() | spam_hosts(raw)
     if block - load_host_blocklist():
@@ -481,6 +516,8 @@ def main():
     result = []
     for target in TARGET_ORDER:
         for extinf, url in buckets[target]:
+            if entry_pats and entry_blocked(url, entry_pats):
+                continue
             result.append(extinf)
             result.append(url)
 
