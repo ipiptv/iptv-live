@@ -6,5 +6,7 @@
 # CCTV-14 少儿：第一个频道是测试台（auth=test 的测试令牌，画面为测试页），非真直播
 38.75.136.137:98/gslb/dsdqbv/cctv14hd
 
-# 浙江卫视：第一个频道是点播频道（cztv 点播流），非直播信号
-ali-xwl.cztv.com/live/channel011080plxw
+# 浙江卫视：cztv 平台（ali-xwl / ali-m-l / ali-vl）全是剧目轮播流，不是卫视直播信号
+# 实测同一时刻：channel001 播《庆余年》、channel01 播《大江大河2》、channel01720Plxw 与 4K 播《父母爱情》
+# 互相都对不上，说明是多路轮播。整个域名一并拉黑（含被误标成 CCTV13、内蒙古卫视的那几条）
+cztv.com/
