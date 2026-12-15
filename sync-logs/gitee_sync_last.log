@@ -1,0 +1,54 @@
+--- run 49577727925 at Tue Dec 15 15:48:34 UTC 2026 ---
+节目单文件: cc.xml difang.xml e.xml gat.xml
+/tmp/gitee/bbxx365.m3u: 15642 行
+/tmp/gitee/bbxx365_hotel.m3u: 7865 行
+/tmp/gitee/bbxx365_ott.m3u: 447 行
+/tmp/gitee/bbxx365_lite.m3u: 8245 行
+/tmp/gitee/bbxx365_mini.m3u: 715 行
+/tmp/gitee/hotel_tvn.m3u: 307 行
+/tmp/gitee/sources.json: 67 行
+/tmp/gitee/cc.xml: 剔除 25 条命中节目，保留 3999 条
+/tmp/gitee/difang.xml: 剔除 0 条命中节目，保留 593 条
+/tmp/gitee/e.xml: 剔除 25 条命中节目，保留 5024 条
+/tmp/gitee/gat.xml: 剔除 0 条命中节目，保留 240 条
+admin.html: 已复制到 Gitee 根目录
+台标图: 已复制 95 张到 Gitee logos/
+[session-ee4886a0] Grpc Receive Pack error: rpc error: code = Internal desc = mutator call: route repository mutator: get primary: scan: ERROR: cannot execute SELECT FOR NO KEY UPDATE in a read-only transaction (SQLSTATE 25006)
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Gitee 推送失败（第 1 次），10s 后重试…
+[session-a6487180] Grpc Receive Pack error: rpc error: code = Internal desc = mutator call: route repository mutator: get primary: scan: ERROR: cannot execute SELECT FOR NO KEY UPDATE in a read-only transaction (SQLSTATE 25006)
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Gitee 推送失败（第 2 次），20s 后重试…
+[session-b742f996] Grpc Receive Pack error: rpc error: code = Internal desc = mutator call: route repository mutator: get primary: scan: ERROR: cannot execute SELECT FOR NO KEY UPDATE in a read-only transaction (SQLSTATE 25006)
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Gitee 推送失败（第 3 次），40s 后重试…
+首次推送失败，尝试剔除 gat.xml 后重推（港澳台节目单可能触发 Gitee 内容审查）
+已剔除: gat.xml
+[session-f144a2b6] Grpc Receive Pack error: rpc error: code = Internal desc = mutator call: route repository mutator: get primary: scan: ERROR: cannot execute SELECT FOR NO KEY UPDATE in a read-only transaction (SQLSTATE 25006)
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Gitee 推送失败（第 1 次），10s 后重试…
+[session-214a2399] Grpc Receive Pack error: rpc error: code = Internal desc = mutator call: route repository mutator: get primary: scan: ERROR: cannot execute SELECT FOR NO KEY UPDATE in a read-only transaction (SQLSTATE 25006)
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Gitee 推送失败（第 2 次），20s 后重试…
+[session-774010b3] Grpc Receive Pack error: rpc error: code = Internal desc = mutator call: route repository mutator: get primary: scan: ERROR: cannot execute SELECT FOR NO KEY UPDATE in a read-only transaction (SQLSTATE 25006)
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Gitee 推送失败（第 3 次），40s 后重试…
+Gitee 推送失败，请查看上面的 git 报错
