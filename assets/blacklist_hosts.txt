@@ -170,3 +170,4 @@ www.wjyu.top  # auto 2026-12-11 0/3
 nas.lyfkai.cn  # auto 2026-12-18 0/3
 hiliu.myds.me  # auto 2026-12-19 0/3
 222.169.85.8  # auto 2026-12-21 0/3
+shcm-stream-cf1.stream.264788.xyz  # auto 2026-12-25 0/3
