@@ -175,3 +175,4 @@ dms.yryyj.site  # auto 2026-12-26 0/3
 zqh2333.top  # auto 2026-12-26 0/3
 153.0.171.163  # auto 2026-12-27 0/3
 www.yyf1991.top  # auto 2026-12-28 0/3
+emby.xlangnan.cn  # auto 2027-01-01 0/3
